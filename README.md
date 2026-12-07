@@ -1,6 +1,7 @@
 # Praktiline töö (Java)
 
-Autor: Sergei Lobõšev
+Õpilane: Roman Loboda
+Õpetaja: Sergei Lobõšev
 
 ## Kompileerimine ja käivitamine
 
@@ -47,4 +48,4 @@ Klaviatuurilt sisestamiseks käivita `java -cp out Harjutus7` või `java -cp out
 - Kõik 14 programmi kompileeriti korraga ülaltoodud `javac` võtmetega ja käivitati käsuga `java -cp`. Kontrollis kasutati väljundkausta `out` ajutises kataloogis. Võrreldi 32 käivituse väljundit oodatud tulemustega. Harjutuste 4 ja 5 lisaharusid kontrolliti ajutistes lähtefailide koopiates. Harjutustes 7 ja 14 kontrolliti kehtivaid valikuid, lubatud vahemikust väljas arve, teksti ning tühja sisendit.
 - Kompileerimisel ei olnud vigu ega hoiatusi. Kõik käivitused lõppesid veata ning väljund vastas oodatule.
 - Sobivat aruandemalli ei leitud. Tulemused on dokumenteeritud siin.
-- GitHubi link puudub. Olemasolevat ühendatud Java repositooriumi ei leitud.
+- Avalik GitHubi repositoorium: https://github.com/gn5sqd99sy-design/Sergey-Lobyshev-Praktiline-Java
